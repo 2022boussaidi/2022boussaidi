@@ -10,7 +10,7 @@
 - 🧩 I build microservices (Spring Cloud, Eureka, API Gateway, Config Server)
 - ⚙️ DevOps mindset: Docker, CI/CD, Kubernetes, Ansible, AWS
 - 📊 Also into data & ML: Python prediction services, ELK, big data streaming
-- 📚 Currently improving my skills in Kotlin
+- 📚 Currently improving my skills in applied LLMs
 - 💌 Open-source projects
 - 📫 How to reach me: [LinkedIn](https://www.linkedin.com/in/chaima-boussaidi)
 
