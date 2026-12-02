@@ -70,6 +70,5 @@
 <h2 align="center">GitHub stats 📈</h2>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=2022boussaidi&show_icons=true&theme=github_dark&hide_border=true" height="165" alt="GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=2022boussaidi&layout=compact&theme=github_dark&hide_border=true" height="165" alt="Top languages" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=2022boussaidi&theme=github-dark-blue&hide_border=true" alt="GitHub streak" />
 </p>
