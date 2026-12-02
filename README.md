@@ -12,7 +12,7 @@
 - 📊 Also into data & ML: Python prediction services, ELK, big data streaming
 - 📚 Currently improving my skills in applied LLMs
 - 💌 Open-source projects
-- 📫 How to reach me: [LinkedIn](https://www.linkedin.com/in/chaima-boussaidi)
+- 📫 How to reach me: [LinkedIn](https://www.linkedin.com/in/chaima-boussaidi-32b3b7201/)
 
 <h2 align="center">Tech stack 💻</h2>
 
